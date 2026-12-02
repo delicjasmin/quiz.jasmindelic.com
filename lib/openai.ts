@@ -49,7 +49,7 @@ const questionResponseJsonSchema = {
 } as const;
 
 function getModelName(): string {
-  return process.env.OPENAI_MODEL?.trim() || "gpt-5-mini";
+  return process.env.OPENAI_MODEL?.trim() || "gpt-6-luna";
 }
 
 async function generateWithModel(
